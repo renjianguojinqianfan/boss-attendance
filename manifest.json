@@ -1,0 +1,41 @@
+{
+  "name": "老板打卡",
+  "short_name": "老板打卡",
+  "description": "简单易用的工人出勤管理工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/x-icon",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/x-icon",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "拍照签到",
+      "short_name": "签到",
+      "description": "快速进行工人打卡拍照",
+      "url": "/?screen=checkin",
+      "icons": [{ "src": "/favicon.ico", "sizes": "192x192" }]
+    },
+    {
+      "name": "查看记录",
+      "short_name": "记录",
+      "description": "查看历史签到记录",
+      "url": "/?screen=records",
+      "icons": [{ "src": "/favicon.ico", "sizes": "192x192" }]
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"]
+}
